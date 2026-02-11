@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-bg">
+
+    <div class="login-card" style="max-width: 800px; margin-top: 50px;">
+        <img src="kle.jpg" class="logo" alt="Logo">
+
+        <h1 class="main-heading">Admin Panel</h1>
+
+        <div style="display: flex; justify-content: space-around;">
+            
+            <!-- Add Student Form -->
+            <div style="flex: 1; padding: 0 20px;">
+                <h2>Add Student</h2>
+                <form method="POST" action="/add-student">
+                    <input type="text" name="name" placeholder="Student Name" required>
+                    <input type="email" name="email" placeholder="Gmail ID" required>
+                    <input type="password" name="password" placeholder="Create Password" required>
+                    <button type="submit">Add Student</button>
+                </form>
+            </div>
+
+            <!-- Add Course Form -->
+            <div style="flex: 1; padding: 0 20px;">
+                <h2>Add Course</h2>
+                <form method="POST" action="/add-course">
+                    <input type="text" name="name" placeholder="Course Name" required>
+                    <textarea name="description" placeholder="Course Description" required style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: sans-serif; height: 108px;"></textarea>
+                    <button type="submit">Add Course</button>
+                </form>
+            </div>
+
+        </div>
+        <p class="link-text" style="margin-top: 20px;">
+            <a href="dashboard.html">Back to Dashboard</a>
+        </p>
+    </div>
+
+</body>
+</html>
